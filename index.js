@@ -1,3 +1,4 @@
+//
 const express = require('express');
 const app = express();
 const db = require('./models');
@@ -15,3 +16,13 @@ db.sequelize.sync()
   .catch((err) => {
     console.log('❌ Database error:', err);
   });
+
+app.post('/komik', async (req, res) => {
+  const data = req.body;
+  try {
+    const komik = await db.Komik.create(data);
+    res.send(komik);
+  } catch (error) {
+    res.status(500).send({ message: error.message });
+  }
+});
