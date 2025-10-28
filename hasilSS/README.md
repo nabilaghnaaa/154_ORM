@@ -1,0 +1,6 @@
+![Tampilan Create/POST](POST.png)
+![Tampilan hasil POST/tambah](Hasilpost.png)
+![Tampilan Update/PUT](PUT.png)
+![Tampilan hasil Update/PUT](HASILput.png)
+![Tampilan Delete/DELETE](DELETE.png)
+![Tampilan hasil setelah DELETE](Hasildelete.png)

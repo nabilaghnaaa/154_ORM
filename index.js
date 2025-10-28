@@ -34,7 +34,7 @@ app.post('/komik', async (req, res) => {
     const data = req.body; // Ambil data dari body request
     try {
         const komik = await db.Komik.create(data); // Buat data komik baru di DB
-        res.end(komik); // Kirim hasilnya ke client (seharusnya pakai res.send)
+        res.send(komik); // Kirim hasilnya ke client (seharusnya pakai res.send)
     } catch (error) {
         // Tangani error
         res.status(500).send({message: error.message});
